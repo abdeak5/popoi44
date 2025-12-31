@@ -1,0 +1,322 @@
+/* Services Page Styles */
+
+.services-page {
+    padding-top: 80px;
+}
+
+/* Services Hero */
+.services-hero {
+    background: var(--gradient-primary);
+    padding: var(--space-20) 0;
+    text-align: center;
+    color: var(--white);
+}
+
+.services-hero h1 {
+    font-size: var(--font-size-4xl);
+    font-weight: 800;
+    margin-bottom: var(--space-4);
+}
+
+.services-hero p {
+    font-size: var(--font-size-lg);
+    opacity: 0.9;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Service Detail Cards */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+}
+
+.service-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-12);
+    align-items: center;
+    padding: var(--space-10);
+    background: var(--white);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow);
+}
+
+.service-detail.reverse {
+    direction: ltr;
+}
+
+.service-detail.reverse .service-content {
+    direction: rtl;
+}
+
+@media (max-width: 968px) {
+    .service-detail {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+        padding: var(--space-6);
+    }
+
+    .service-detail.reverse {
+        direction: rtl;
+    }
+
+    .service-visual {
+        order: -1;
+    }
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+.service-icon-lg {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    border-radius: var(--radius-xl);
+}
+
+.service-content h2 {
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    color: var(--gray-800);
+}
+
+.service-desc {
+    font-size: var(--font-size-base);
+    color: var(--gray-600);
+    line-height: 1.8;
+    margin-bottom: var(--space-6);
+}
+
+/* Service Features */
+.service-features {
+    margin-bottom: var(--space-6);
+}
+
+.service-features h4 {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: var(--gray-700);
+    margin-bottom: var(--space-4);
+}
+
+.service-features ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+}
+
+@media (max-width: 640px) {
+    .service-features ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+.service-features li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--gray-600);
+}
+
+.service-features svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+/* Service Meta */
+.service-meta {
+    display: flex;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+    padding: var(--space-4);
+    background: var(--gray-50);
+    border-radius: var(--radius-lg);
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.meta-label {
+    font-size: var(--font-size-xs);
+    color: var(--gray-500);
+    font-weight: 500;
+}
+
+.meta-value {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: var(--gray-800);
+}
+
+.service-content .btn {
+    display: inline-flex;
+}
+
+.service-content .btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Service Visual */
+.service-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+.visual-card {
+    width: 250px;
+    height: 300px;
+    background: linear-gradient(145deg, var(--accent), color-mix(in srgb, var(--accent) 80%, white));
+    border-radius: var(--radius-2xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-6);
+    box-shadow: 0 20px 60px color-mix(in srgb, var(--accent) 30%, transparent);
+    position: relative;
+    overflow: hidden;
+}
+
+.visual-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+}
+
+.visual-icon {
+    font-size: 4rem;
+    position: relative;
+    z-index: 1;
+}
+
+.visual-lines {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    position: relative;
+    z-index: 1;
+}
+
+.visual-lines span {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: var(--radius-full);
+}
+
+.visual-lines span:nth-child(1) {
+    width: 100px;
+}
+
+.visual-lines span:nth-child(2) {
+    width: 80px;
+}
+
+.visual-lines span:nth-child(3) {
+    width: 60px;
+}
+
+/* Process Section */
+.process-section {
+    background: var(--gray-50);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+@media (max-width: 968px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.process-step {
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    transition: all var(--transition);
+}
+
+.process-step:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-xl);
+    font-weight: 800;
+    color: var(--primary);
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: var(--radius-full);
+}
+
+.process-step h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--gray-800);
+    margin-bottom: var(--space-2);
+}
+
+.process-step p {
+    color: var(--gray-500);
+    font-size: var(--font-size-sm);
+}
+
+/* Services CTA */
+.services-cta {
+    background: var(--gradient-dark);
+    padding: var(--space-16) 0;
+    text-align: center;
+}
+
+.services-cta h2 {
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: var(--space-4);
+}
+
+.services-cta p {
+    font-size: var(--font-size-lg);
+    color: var(--gray-400);
+    margin-bottom: var(--space-8);
+}
